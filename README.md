@@ -82,4 +82,4 @@ This command will create a new directory named `octocat` in your current folder.
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the baniminator License.
