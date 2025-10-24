@@ -2,8 +2,8 @@ import requests
 import json
 import csv
 import sys
-import argparse  # New import
-import os        # New import
+import argparse   
+import os         
 
 def fetch_all_starred_repos(username):
     """
@@ -35,10 +35,9 @@ def fetch_all_starred_repos(username):
             params['page'] += 1
             
         except requests.exceptions.HTTPError as e:
-            # Handle user not found specifically
             if response.status_code == 404:
                 print(f"Error: User '{username}' not found.")
-                return None # Return None to stop the script
+                return None 
             print(f"HTTP Error: {e}")
             print(f"Body: {response.text}")
             break
@@ -56,7 +55,6 @@ def sort_repos(repos):
     print("Sorting repos by star count...")
     return sorted(repos, key=lambda x: x['stars'], reverse=True)
 
-# --- Exporter Functions (No changes needed) ---
 
 def export_to_json(data, filename):
     """Saves the data to a JSON file."""
@@ -85,10 +83,8 @@ def export_to_txt(data, filename):
             f.write(f"{item['repo_name']}, Stars: {item['stars']}\n")
     print(f"Successfully exported data to {filename}")
 
-# --- Main script execution (Updated) ---
 
 if __name__ == "__main__":
-    # 1. Set up the argument parser
     parser = argparse.ArgumentParser(description="Fetch and export a GitHub user's starred repos.")
     
     parser.add_argument(
@@ -100,27 +96,23 @@ if __name__ == "__main__":
     
     parser.add_argument(
         "--formats",
-        nargs='+',  # This allows one or more arguments (e.g., csv json)
+        nargs='+',  
         required=True,
-        choices=['csv', 'json', 'txt'], # Validates input
+        choices=['csv', 'json', 'txt'], 
         help="The file format(s) to export (e.g., csv json txt)."
     )
     
-    # 2. Parse the arguments from the command line
     args = parser.parse_args()
     
     username = args.user
     formats = args.formats
     
-    # 3. Create the output directory based on the username
     output_dir = username
-    os.makedirs(output_dir, exist_ok=True) # exist_ok=True prevents errors if it already exists
+    os.makedirs(output_dir, exist_ok=True)  
     print(f"Output will be saved in: ./{output_dir}/\n")
     
-    # 4. Fetch and sort the data
     repos_list = fetch_all_starred_repos(username)
     
-    # 5. Proceed only if data was successfully fetched
     if repos_list:
         sorted_list = sort_repos(repos_list)
         
@@ -128,11 +120,9 @@ if __name__ == "__main__":
         for repo in sorted_list[:5]:
             print(f"{repo['repo_name']} (Stars: {repo['stars']})")
         
-        # 6. Conditionally export based on the --formats argument
         print("\n--- Exporting Files ---")
         
         if 'json' in formats:
-            # Use os.path.join to correctly create the file path
             filepath = os.path.join(output_dir, "github_stars.json")
             export_to_json(sorted_list, filepath)
             
