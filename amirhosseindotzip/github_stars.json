@@ -1,7 +1,7 @@
 [
     {
         "repo_name": "codecrafters-io/build-your-own-x",
-        "stars": 429099
+        "stars": 429101
     },
     {
         "repo_name": "sindresorhus/awesome",
@@ -13,7 +13,7 @@
     },
     {
         "repo_name": "public-apis/public-apis",
-        "stars": 371836
+        "stars": 371837
     },
     {
         "repo_name": "kamranahmedse/developer-roadmap",
@@ -21,7 +21,7 @@
     },
     {
         "repo_name": "awesome-selfhosted/awesome-selfhosted",
-        "stars": 254381
+        "stars": 254382
     },
     {
         "repo_name": "practical-tutorials/project-based-learning",
@@ -29,7 +29,7 @@
     },
     {
         "repo_name": "facebook/react",
-        "stars": 240010
+        "stars": 240012
     },
     {
         "repo_name": "TheAlgorithms/Python",
@@ -45,7 +45,7 @@
     },
     {
         "repo_name": "trimstray/the-book-of-secret-knowledge",
-        "stars": 190951
+        "stars": 190952
     },
     {
         "repo_name": "ohmyzsh/ohmyzsh",
@@ -57,7 +57,7 @@
     },
     {
         "repo_name": "microsoft/vscode",
-        "stars": 177846
+        "stars": 177847
     },
     {
         "repo_name": "AUTOMATIC1111/stable-diffusion-webui",
@@ -69,7 +69,7 @@
     },
     {
         "repo_name": "huggingface/transformers",
-        "stars": 151535
+        "stars": 151536
     },
     {
         "repo_name": "n8n-io/n8n",
@@ -89,19 +89,19 @@
     },
     {
         "repo_name": "yt-dlp/yt-dlp",
-        "stars": 131988
+        "stars": 131989
     },
     {
         "repo_name": "golang/go",
-        "stars": 130492
+        "stars": 130493
     },
     {
         "repo_name": "microsoft/PowerToys",
-        "stars": 125102
+        "stars": 125103
     },
     {
         "repo_name": "excalidraw/excalidraw",
-        "stars": 109091
+        "stars": 109092
     },
     {
         "repo_name": "axios/axios",
@@ -125,7 +125,7 @@
     },
     {
         "repo_name": "shadcn-ui/ui",
-        "stars": 98300
+        "stars": 98303
     },
     {
         "repo_name": "ant-design/ant-design",
@@ -185,7 +185,7 @@
     },
     {
         "repo_name": "google-gemini/gemini-cli",
-        "stars": 80242
+        "stars": 80243
     },
     {
         "repo_name": "bregman-arie/devops-exercises",
@@ -193,11 +193,11 @@
     },
     {
         "repo_name": "clash-verge-rev/clash-verge-rev",
-        "stars": 79156
+        "stars": 79157
     },
     {
         "repo_name": "MunGell/awesome-for-beginners",
-        "stars": 78953
+        "stars": 78954
     },
     {
         "repo_name": "syncthing/syncthing",
@@ -249,7 +249,7 @@
     },
     {
         "repo_name": "jesseduffield/lazygit",
-        "stars": 66579
+        "stars": 66580
     },
     {
         "repo_name": "danielmiessler/SecLists",
@@ -305,7 +305,7 @@
     },
     {
         "repo_name": "FFmpeg/FFmpeg",
-        "stars": 54085
+        "stars": 54086
     },
     {
         "repo_name": "rclone/rclone",
@@ -333,7 +333,7 @@
     },
     {
         "repo_name": "termux/termux-app",
-        "stars": 46212
+        "stars": 46213
     },
     {
         "repo_name": "2dust/v2rayNG",
@@ -461,7 +461,7 @@
     },
     {
         "repo_name": "myshell-ai/OpenVoice",
-        "stars": 35144
+        "stars": 35145
     },
     {
         "repo_name": "solidjs/solid",
@@ -509,7 +509,7 @@
     },
     {
         "repo_name": "google/comprehensive-rust",
-        "stars": 32180
+        "stars": 32181
     },
     {
         "repo_name": "XTLS/Xray-core",
@@ -533,7 +533,7 @@
     },
     {
         "repo_name": "DevToys-app/DevToys",
-        "stars": 30264
+        "stars": 30265
     },
     {
         "repo_name": "Raphire/Win11Debloat",
@@ -549,7 +549,7 @@
     },
     {
         "repo_name": "sxyazi/yazi",
-        "stars": 29166
+        "stars": 29167
     },
     {
         "repo_name": "telegramdesktop/tdesktop",
@@ -617,7 +617,7 @@
     },
     {
         "repo_name": "MHSanaei/3x-ui",
-        "stars": 25015
+        "stars": 25016
     },
     {
         "repo_name": "ungoogled-software/ungoogled-chromium",
@@ -653,7 +653,7 @@
     },
     {
         "repo_name": "jivoi/awesome-osint",
-        "stars": 23278
+        "stars": 23279
     },
     {
         "repo_name": "dracula/dracula-theme",
@@ -717,7 +717,7 @@
     },
     {
         "repo_name": "AutomaApp/automa",
-        "stars": 20383
+        "stars": 20384
     },
     {
         "repo_name": "wsdjeg/SpaceVim",
@@ -945,7 +945,7 @@
     },
     {
         "repo_name": "coderamp-labs/gitingest",
-        "stars": 12908
+        "stars": 12909
     },
     {
         "repo_name": "crimx/ext-saladict",
@@ -965,7 +965,7 @@
     },
     {
         "repo_name": "srwi/EverythingToolbar",
-        "stars": 12545
+        "stars": 12546
     },
     {
         "repo_name": "zalandoresearch/fashion-mnist",
@@ -1133,7 +1133,7 @@
     },
     {
         "repo_name": "NopeCHALLC/nopecha-extension",
-        "stars": 8707
+        "stars": 8708
     },
     {
         "repo_name": "minbrowser/min",
