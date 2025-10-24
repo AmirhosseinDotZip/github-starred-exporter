@@ -1,0 +1,3394 @@
+[
+    {
+        "repo_name": "codecrafters-io/build-your-own-x",
+        "stars": 429099
+    },
+    {
+        "repo_name": "sindresorhus/awesome",
+        "stars": 409042
+    },
+    {
+        "repo_name": "EbookFoundation/free-programming-books",
+        "stars": 374753
+    },
+    {
+        "repo_name": "public-apis/public-apis",
+        "stars": 371836
+    },
+    {
+        "repo_name": "kamranahmedse/developer-roadmap",
+        "stars": 341850
+    },
+    {
+        "repo_name": "awesome-selfhosted/awesome-selfhosted",
+        "stars": 254381
+    },
+    {
+        "repo_name": "practical-tutorials/project-based-learning",
+        "stars": 247629
+    },
+    {
+        "repo_name": "facebook/react",
+        "stars": 240010
+    },
+    {
+        "repo_name": "TheAlgorithms/Python",
+        "stars": 211926
+    },
+    {
+        "repo_name": "vuejs/vue",
+        "stars": 209613
+    },
+    {
+        "repo_name": "tensorflow/tensorflow",
+        "stars": 192173
+    },
+    {
+        "repo_name": "trimstray/the-book-of-secret-knowledge",
+        "stars": 190951
+    },
+    {
+        "repo_name": "ohmyzsh/ohmyzsh",
+        "stars": 182231
+    },
+    {
+        "repo_name": "Significant-Gravitas/AutoGPT",
+        "stars": 179219
+    },
+    {
+        "repo_name": "microsoft/vscode",
+        "stars": 177846
+    },
+    {
+        "repo_name": "AUTOMATIC1111/stable-diffusion-webui",
+        "stars": 157493
+    },
+    {
+        "repo_name": "ollama/ollama",
+        "stars": 154643
+    },
+    {
+        "repo_name": "huggingface/transformers",
+        "stars": 151535
+    },
+    {
+        "repo_name": "n8n-io/n8n",
+        "stars": 151332
+    },
+    {
+        "repo_name": "ytdl-org/youtube-dl",
+        "stars": 138509
+    },
+    {
+        "repo_name": "f/awesome-chatgpt-prompts",
+        "stars": 135677
+    },
+    {
+        "repo_name": "vercel/next.js",
+        "stars": 135238
+    },
+    {
+        "repo_name": "yt-dlp/yt-dlp",
+        "stars": 131988
+    },
+    {
+        "repo_name": "golang/go",
+        "stars": 130492
+    },
+    {
+        "repo_name": "microsoft/PowerToys",
+        "stars": 125102
+    },
+    {
+        "repo_name": "excalidraw/excalidraw",
+        "stars": 109091
+    },
+    {
+        "repo_name": "axios/axios",
+        "stars": 107992
+    },
+    {
+        "repo_name": "microsoft/TypeScript",
+        "stars": 106493
+    },
+    {
+        "repo_name": "fatedier/frp",
+        "stars": 99921
+    },
+    {
+        "repo_name": "deepseek-ai/DeepSeek-V3",
+        "stars": 99915
+    },
+    {
+        "repo_name": "papers-we-love/papers-we-love",
+        "stars": 99506
+    },
+    {
+        "repo_name": "shadcn-ui/ui",
+        "stars": 98300
+    },
+    {
+        "repo_name": "ant-design/ant-design",
+        "stars": 96435
+    },
+    {
+        "repo_name": "nvbn/thefuck",
+        "stars": 94447
+    },
+    {
+        "repo_name": "mtdvio/every-programmer-should-know",
+        "stars": 93753
+    },
+    {
+        "repo_name": "neovim/neovim",
+        "stars": 93672
+    },
+    {
+        "repo_name": "tailwindlabs/tailwindcss",
+        "stars": 90756
+    },
+    {
+        "repo_name": "openai/whisper",
+        "stars": 89865
+    },
+    {
+        "repo_name": "2dust/v2rayN",
+        "stars": 88546
+    },
+    {
+        "repo_name": "florinpop17/app-ideas",
+        "stars": 87255
+    },
+    {
+        "repo_name": "opencv/opencv",
+        "stars": 84596
+    },
+    {
+        "repo_name": "gohugoio/hugo",
+        "stars": 84329
+    },
+    {
+        "repo_name": "gothinkster/realworld",
+        "stars": 82457
+    },
+    {
+        "repo_name": "microsoft/markitdown",
+        "stars": 82053
+    },
+    {
+        "repo_name": "oven-sh/bun",
+        "stars": 81717
+    },
+    {
+        "repo_name": "tonsky/FiraCode",
+        "stars": 80375
+    },
+    {
+        "repo_name": "google-gemini/gemini-cli",
+        "stars": 80242
+    },
+    {
+        "repo_name": "bregman-arie/devops-exercises",
+        "stars": 79491
+    },
+    {
+        "repo_name": "clash-verge-rev/clash-verge-rev",
+        "stars": 79156
+    },
+    {
+        "repo_name": "MunGell/awesome-for-beginners",
+        "stars": 78953
+    },
+    {
+        "repo_name": "syncthing/syncthing",
+        "stars": 77033
+    },
+    {
+        "repo_name": "anuraghazra/github-readme-stats",
+        "stars": 76624
+    },
+    {
+        "repo_name": "junegunn/fzf",
+        "stars": 74651
+    },
+    {
+        "repo_name": "browser-use/browser-use",
+        "stars": 71698
+    },
+    {
+        "repo_name": "CompVis/stable-diffusion",
+        "stars": 71663
+    },
+    {
+        "repo_name": "ventoy/Ventoy",
+        "stars": 71404
+    },
+    {
+        "repo_name": "astral-sh/uv",
+        "stars": 70816
+    },
+    {
+        "repo_name": "tesseract-ocr/tesseract",
+        "stars": 70471
+    },
+    {
+        "repo_name": "enaqx/awesome-react",
+        "stars": 70463
+    },
+    {
+        "repo_name": "josephmisiti/awesome-machine-learning",
+        "stars": 70341
+    },
+    {
+        "repo_name": "sherlock-project/sherlock",
+        "stars": 69757
+    },
+    {
+        "repo_name": "twitter/the-algorithm",
+        "stars": 67617
+    },
+    {
+        "repo_name": "jesseduffield/lazygit",
+        "stars": 66579
+    },
+    {
+        "repo_name": "danielmiessler/SecLists",
+        "stars": 66465
+    },
+    {
+        "repo_name": "xtekky/gpt4free",
+        "stars": 65439
+    },
+    {
+        "repo_name": "bradtraversy/design-resources-for-developers",
+        "stars": 63448
+    },
+    {
+        "repo_name": "alacritty/alacritty",
+        "stars": 60758
+    },
+    {
+        "repo_name": "ryanoasis/nerd-fonts",
+        "stars": 60148
+    },
+    {
+        "repo_name": "tldr-pages/tldr",
+        "stars": 59810
+    },
+    {
+        "repo_name": "gorhill/uBlock",
+        "stars": 59282
+    },
+    {
+        "repo_name": "CorentinJ/Real-Time-Voice-Cloning",
+        "stars": 58644
+    },
+    {
+        "repo_name": "BurntSushi/ripgrep",
+        "stars": 56715
+    },
+    {
+        "repo_name": "toeverything/AFFiNE",
+        "stars": 56233
+    },
+    {
+        "repo_name": "sharkdp/bat",
+        "stars": 55471
+    },
+    {
+        "repo_name": "pmndrs/zustand",
+        "stars": 55302
+    },
+    {
+        "repo_name": "Textualize/rich",
+        "stars": 54167
+    },
+    {
+        "repo_name": "FFmpeg/FFmpeg",
+        "stars": 54085
+    },
+    {
+        "repo_name": "rclone/rclone",
+        "stars": 53112
+    },
+    {
+        "repo_name": "mozilla/pdf.js",
+        "stars": 52118
+    },
+    {
+        "repo_name": "Asabeneh/30-Days-Of-Python",
+        "stars": 51524
+    },
+    {
+        "repo_name": "x64dbg/x64dbg",
+        "stars": 47095
+    },
+    {
+        "repo_name": "lllyasviel/Fooocus",
+        "stars": 46863
+    },
+    {
+        "repo_name": "type-challenges/type-challenges",
+        "stars": 46805
+    },
+    {
+        "repo_name": "termux/termux-app",
+        "stars": 46212
+    },
+    {
+        "repo_name": "2dust/v2rayNG",
+        "stars": 46067
+    },
+    {
+        "repo_name": "isocpp/CppCoreGuidelines",
+        "stars": 44327
+    },
+    {
+        "repo_name": "ggml-org/whisper.cpp",
+        "stars": 44011
+    },
+    {
+        "repo_name": "microsoft/AI-For-Beginners",
+        "stars": 43332
+    },
+    {
+        "repo_name": "coqui-ai/TTS",
+        "stars": 43116
+    },
+    {
+        "repo_name": "tw93/Pake",
+        "stars": 43068
+    },
+    {
+        "repo_name": "k88hudson/git-flight-rules",
+        "stars": 42443
+    },
+    {
+        "repo_name": "ChrisTitusTech/winutil",
+        "stars": 41755
+    },
+    {
+        "repo_name": "zhongyang219/TrafficMonitor",
+        "stars": 41453
+    },
+    {
+        "repo_name": "upscayl/upscayl",
+        "stars": 40706
+    },
+    {
+        "repo_name": "lukasz-madon/awesome-remote-job",
+        "stars": 40530
+    },
+    {
+        "repo_name": "colinhacks/zod",
+        "stars": 40451
+    },
+    {
+        "repo_name": "chubin/cheat.sh",
+        "stars": 40349
+    },
+    {
+        "repo_name": "sharkdp/fd",
+        "stars": 40194
+    },
+    {
+        "repo_name": "files-community/Files",
+        "stars": 39884
+    },
+    {
+        "repo_name": "curl/curl",
+        "stars": 39635
+    },
+    {
+        "repo_name": "vim/vim",
+        "stars": 39155
+    },
+    {
+        "repo_name": "saadeghi/daisyui",
+        "stars": 39116
+    },
+    {
+        "repo_name": "aria2/aria2",
+        "stars": 39022
+    },
+    {
+        "repo_name": "trpc/trpc",
+        "stars": 38746
+    },
+    {
+        "repo_name": "suno-ai/bark",
+        "stars": 38629
+    },
+    {
+        "repo_name": "google/styleguide",
+        "stars": 38619
+    },
+    {
+        "repo_name": "freeCodeCamp/devdocs",
+        "stars": 37674
+    },
+    {
+        "repo_name": "LAION-AI/Open-Assistant",
+        "stars": 37483
+    },
+    {
+        "repo_name": "naptha/tesseract.js",
+        "stars": 37396
+    },
+    {
+        "repo_name": "satwikkansal/wtfpython",
+        "stars": 36750
+    },
+    {
+        "repo_name": "yeongpin/cursor-free-vip",
+        "stars": 36554
+    },
+    {
+        "repo_name": "open-guides/og-aws",
+        "stars": 36413
+    },
+    {
+        "repo_name": "charmbracelet/bubbletea",
+        "stars": 35985
+    },
+    {
+        "repo_name": "spacedriveapp/spacedrive",
+        "stars": 35482
+    },
+    {
+        "repo_name": "alvarotrigo/fullPage.js",
+        "stars": 35480
+    },
+    {
+        "repo_name": "myshell-ai/OpenVoice",
+        "stars": 35144
+    },
+    {
+        "repo_name": "solidjs/solid",
+        "stars": 34450
+    },
+    {
+        "repo_name": "zenorocha/clipboard.js",
+        "stars": 34178
+    },
+    {
+        "repo_name": "mifi/lossless-cut",
+        "stars": 34087
+    },
+    {
+        "repo_name": "drawdb-io/drawdb",
+        "stars": 33918
+    },
+    {
+        "repo_name": "qbittorrent/qBittorrent",
+        "stars": 33594
+    },
+    {
+        "repo_name": "carbon-language/carbon-lang",
+        "stars": 33396
+    },
+    {
+        "repo_name": "pbatard/rufus",
+        "stars": 33275
+    },
+    {
+        "repo_name": "TheAlgorithms/C-Plus-Plus",
+        "stars": 33202
+    },
+    {
+        "repo_name": "nextcloud/server",
+        "stars": 33087
+    },
+    {
+        "repo_name": "xinntao/Real-ESRGAN",
+        "stars": 32932
+    },
+    {
+        "repo_name": "mpv-player/mpv",
+        "stars": 32408
+    },
+    {
+        "repo_name": "google/comprehensive-rust",
+        "stars": 32180
+    },
+    {
+        "repo_name": "XTLS/Xray-core",
+        "stars": 31932
+    },
+    {
+        "repo_name": "Textualize/textual",
+        "stars": 31732
+    },
+    {
+        "repo_name": "amix/vimrc",
+        "stars": 31536
+    },
+    {
+        "repo_name": "ajeetdsouza/zoxide",
+        "stars": 30716
+    },
+    {
+        "repo_name": "iawia002/lux",
+        "stars": 30549
+    },
+    {
+        "repo_name": "DevToys-app/DevToys",
+        "stars": 30264
+    },
+    {
+        "repo_name": "Raphire/Win11Debloat",
+        "stars": 30196
+    },
+    {
+        "repo_name": "VincentGarreau/particles.js",
+        "stars": 30154
+    },
+    {
+        "repo_name": "containers/podman",
+        "stars": 29357
+    },
+    {
+        "repo_name": "sxyazi/yazi",
+        "stars": 29166
+    },
+    {
+        "repo_name": "telegramdesktop/tdesktop",
+        "stars": 28896
+    },
+    {
+        "repo_name": "immerjs/immer",
+        "stars": 28667
+    },
+    {
+        "repo_name": "t3-oss/create-t3-app",
+        "stars": 28150
+    },
+    {
+        "repo_name": "tailwindlabs/headlessui",
+        "stars": 28072
+    },
+    {
+        "repo_name": "michalsnik/aos",
+        "stars": 27904
+    },
+    {
+        "repo_name": "viatsko/awesome-vscode",
+        "stars": 27879
+    },
+    {
+        "repo_name": "nvim-lua/kickstart.nvim",
+        "stars": 27853
+    },
+    {
+        "repo_name": "SagerNet/sing-box",
+        "stars": 27537
+    },
+    {
+        "repo_name": "reflex-dev/reflex",
+        "stars": 27229
+    },
+    {
+        "repo_name": "emilk/egui",
+        "stars": 26884
+    },
+    {
+        "repo_name": "KurtBestor/Hitomi-Downloader",
+        "stars": 26369
+    },
+    {
+        "repo_name": "ComposioHQ/composio",
+        "stars": 25829
+    },
+    {
+        "repo_name": "Vision-CAIR/MiniGPT-4",
+        "stars": 25743
+    },
+    {
+        "repo_name": "ArchiveBox/ArchiveBox",
+        "stars": 25256
+    },
+    {
+        "repo_name": "withfig/autocomplete",
+        "stars": 25047
+    },
+    {
+        "repo_name": "modular/modular",
+        "stars": 25035
+    },
+    {
+        "repo_name": "MHSanaei/3x-ui",
+        "stars": 25015
+    },
+    {
+        "repo_name": "ungoogled-software/ungoogled-chromium",
+        "stars": 24520
+    },
+    {
+        "repo_name": "keepassxreboot/keepassxc",
+        "stars": 24504
+    },
+    {
+        "repo_name": "koodo-reader/koodo-reader",
+        "stars": 24259
+    },
+    {
+        "repo_name": "ogham/exa",
+        "stars": 24185
+    },
+    {
+        "repo_name": "tayllan/awesome-algorithms",
+        "stars": 24017
+    },
+    {
+        "repo_name": "The-Art-of-Hacking/h4cker",
+        "stars": 23717
+    },
+    {
+        "repo_name": "gpakosz/.tmux",
+        "stars": 23684
+    },
+    {
+        "repo_name": "LazyVim/LazyVim",
+        "stars": 23562
+    },
+    {
+        "repo_name": "jivoi/awesome-osint",
+        "stars": 23278
+    },
+    {
+        "repo_name": "dracula/dracula-theme",
+        "stars": 23192
+    },
+    {
+        "repo_name": "sqlitebrowser/sqlitebrowser",
+        "stars": 23101
+    },
+    {
+        "repo_name": "osquery/osquery",
+        "stars": 22826
+    },
+    {
+        "repo_name": "wilsonfreitas/awesome-quant",
+        "stars": 22714
+    },
+    {
+        "repo_name": "markerikson/react-redux-links",
+        "stars": 22625
+    },
+    {
+        "repo_name": "zzzgydi/clash-verge",
+        "stars": 21983
+    },
+    {
+        "repo_name": "copy/v86",
+        "stars": 21596
+    },
+    {
+        "repo_name": "jj-vcs/jj",
+        "stars": 21469
+    },
+    {
+        "repo_name": "GoogleContainerTools/distroless",
+        "stars": 21466
+    },
+    {
+        "repo_name": "HandBrake/HandBrake",
+        "stars": 21036
+    },
+    {
+        "repo_name": "GopeedLab/gopeed",
+        "stars": 20747
+    },
+    {
+        "repo_name": "gitui-org/gitui",
+        "stars": 20715
+    },
+    {
+        "repo_name": "RealKai42/qwerty-learner",
+        "stars": 20610
+    },
+    {
+        "repo_name": "karakeep-app/karakeep",
+        "stars": 20573
+    },
+    {
+        "repo_name": "JanDeDobbeleer/oh-my-posh",
+        "stars": 20389
+    },
+    {
+        "repo_name": "AutomaApp/automa",
+        "stars": 20383
+    },
+    {
+        "repo_name": "wsdjeg/SpaceVim",
+        "stars": 20337
+    },
+    {
+        "repo_name": "neondatabase/neon",
+        "stars": 20015
+    },
+    {
+        "repo_name": "preservim/nerdtree",
+        "stars": 19998
+    },
+    {
+        "repo_name": "matiassingers/awesome-readme",
+        "stars": 19904
+    },
+    {
+        "repo_name": "Lissy93/personal-security-checklist",
+        "stars": 19889
+    },
+    {
+        "repo_name": "gildas-lormeau/SingleFile",
+        "stars": 19320
+    },
+    {
+        "repo_name": "rockerBOO/awesome-neovim",
+        "stars": 19299
+    },
+    {
+        "repo_name": "LunarVim/LunarVim",
+        "stars": 19136
+    },
+    {
+        "repo_name": "shadcn-ui/taxonomy",
+        "stars": 19063
+    },
+    {
+        "repo_name": "mdx-js/mdx",
+        "stars": 18938
+    },
+    {
+        "repo_name": "bgstaal/multipleWindow3dScene",
+        "stars": 18925
+    },
+    {
+        "repo_name": "marticliment/UniGetUI",
+        "stars": 18887
+    },
+    {
+        "repo_name": "monkeytypegame/monkeytype",
+        "stars": 18627
+    },
+    {
+        "repo_name": "SpotX-Official/SpotX",
+        "stars": 18486
+    },
+    {
+        "repo_name": "nvim-telescope/telescope.nvim",
+        "stars": 18443
+    },
+    {
+        "repo_name": "emmabostian/developer-portfolios",
+        "stars": 18346
+    },
+    {
+        "repo_name": "eza-community/eza",
+        "stars": 18081
+    },
+    {
+        "repo_name": "vim-airline/vim-airline",
+        "stars": 17925
+    },
+    {
+        "repo_name": "dockur/macos",
+        "stars": 17588
+    },
+    {
+        "repo_name": "RPCS3/rpcs3",
+        "stars": 17566
+    },
+    {
+        "repo_name": "mhinz/vim-galore",
+        "stars": 17522
+    },
+    {
+        "repo_name": "mahmoud/awesome-python-applications",
+        "stars": 17496
+    },
+    {
+        "repo_name": "rocksdanister/lively",
+        "stars": 17408
+    },
+    {
+        "repo_name": "cheat-engine/cheat-engine",
+        "stars": 17144
+    },
+    {
+        "repo_name": "bluesky-social/social-app",
+        "stars": 17060
+    },
+    {
+        "repo_name": "netchx/netch",
+        "stars": 16985
+    },
+    {
+        "repo_name": "pallets/click",
+        "stars": 16942
+    },
+    {
+        "repo_name": "learn-anything/learn-anything",
+        "stars": 16837
+    },
+    {
+        "repo_name": "wting/autojump",
+        "stars": 16703
+    },
+    {
+        "repo_name": "skywind3000/kcp",
+        "stars": 16386
+    },
+    {
+        "repo_name": "nukeop/nuclear",
+        "stars": 16199
+    },
+    {
+        "repo_name": "NVIDIA-NeMo/NeMo",
+        "stars": 15940
+    },
+    {
+        "repo_name": "clauderic/dnd-kit",
+        "stars": 15925
+    },
+    {
+        "repo_name": "ntdevlabs/tiny11builder",
+        "stars": 15773
+    },
+    {
+        "repo_name": "dutchcoders/transfer.sh",
+        "stars": 15703
+    },
+    {
+        "repo_name": "dropbox/zxcvbn",
+        "stars": 15695
+    },
+    {
+        "repo_name": "johannesjo/super-productivity",
+        "stars": 15689
+    },
+    {
+        "repo_name": "smicallef/spiderfoot",
+        "stars": 15629
+    },
+    {
+        "repo_name": "yorukot/superfile",
+        "stars": 15580
+    },
+    {
+        "repo_name": "javascript-obfuscator/javascript-obfuscator",
+        "stars": 15412
+    },
+    {
+        "repo_name": "MatsuriDayo/nekoray",
+        "stars": 14954
+    },
+    {
+        "repo_name": "microsoft/pyright",
+        "stars": 14913
+    },
+    {
+        "repo_name": "aniftyco/awesome-tailwindcss",
+        "stars": 14608
+    },
+    {
+        "repo_name": "elder-plinius/L1B3RT4S",
+        "stars": 14601
+    },
+    {
+        "repo_name": "flairNLP/flair",
+        "stars": 14306
+    },
+    {
+        "repo_name": "alshedivat/al-folio",
+        "stars": 14295
+    },
+    {
+        "repo_name": "beetbox/beets",
+        "stars": 14062
+    },
+    {
+        "repo_name": "http-party/http-server",
+        "stars": 14048
+    },
+    {
+        "repo_name": "federico-busato/Modern-CPP-Programming",
+        "stars": 13954
+    },
+    {
+        "repo_name": "tpope/vim-surround",
+        "stars": 13924
+    },
+    {
+        "repo_name": "ZachGoldberg/Startup-CTO-Handbook",
+        "stars": 13857
+    },
+    {
+        "repo_name": "AstroNvim/AstroNvim",
+        "stars": 13851
+    },
+    {
+        "repo_name": "v2rayA/v2rayA",
+        "stars": 13669
+    },
+    {
+        "repo_name": "tmux-plugins/tpm",
+        "stars": 13607
+    },
+    {
+        "repo_name": "DrewThomasson/ebook2audiobook",
+        "stars": 13534
+    },
+    {
+        "repo_name": "jujumilk3/leaked-system-prompts",
+        "stars": 13350
+    },
+    {
+        "repo_name": "coderamp-labs/gitingest",
+        "stars": 12908
+    },
+    {
+        "repo_name": "crimx/ext-saladict",
+        "stars": 12858
+    },
+    {
+        "repo_name": "TomSchimansky/CustomTkinter",
+        "stars": 12822
+    },
+    {
+        "repo_name": "OJ/gobuster",
+        "stars": 12751
+    },
+    {
+        "repo_name": "dottxt-ai/outlines",
+        "stars": 12739
+    },
+    {
+        "repo_name": "srwi/EverythingToolbar",
+        "stars": 12545
+    },
+    {
+        "repo_name": "zalandoresearch/fashion-mnist",
+        "stars": 12488
+    },
+    {
+        "repo_name": "wavetermdev/waveterm",
+        "stars": 12402
+    },
+    {
+        "repo_name": "DoctorWkt/acwj",
+        "stars": 12365
+    },
+    {
+        "repo_name": "zealdocs/zeal",
+        "stars": 12354
+    },
+    {
+        "repo_name": "Tichau/FileConverter",
+        "stars": 12318
+    },
+    {
+        "repo_name": "M2Team/NanaZip",
+        "stars": 12240
+    },
+    {
+        "repo_name": "ajayyy/SponsorBlock",
+        "stars": 12183
+    },
+    {
+        "repo_name": "mrpond/BlockTheSpot",
+        "stars": 12108
+    },
+    {
+        "repo_name": "orf/gping",
+        "stars": 12081
+    },
+    {
+        "repo_name": "MustardChef/WSABuilds",
+        "stars": 12069
+    },
+    {
+        "repo_name": "DustinBrett/daedalOS",
+        "stars": 12049
+    },
+    {
+        "repo_name": "catdad/canvas-confetti",
+        "stars": 12046
+    },
+    {
+        "repo_name": "Team-xManager/xManager",
+        "stars": 11920
+    },
+    {
+        "repo_name": "arkenfox/user.js",
+        "stars": 11724
+    },
+    {
+        "repo_name": "TheOdinProject/curriculum",
+        "stars": 11663
+    },
+    {
+        "repo_name": "Flow-Launcher/Flow.Launcher",
+        "stars": 11610
+    },
+    {
+        "repo_name": "qdm12/gluetun",
+        "stars": 11377
+    },
+    {
+        "repo_name": "The-Cool-Coders/Project-Ideas-And-Resources",
+        "stars": 11028
+    },
+    {
+        "repo_name": "amir1376/ab-download-manager",
+        "stars": 11011
+    },
+    {
+        "repo_name": "Shabinder/SpotiFlyer",
+        "stars": 10948
+    },
+    {
+        "repo_name": "openai/DALL-E",
+        "stars": 10870
+    },
+    {
+        "repo_name": "timolins/react-hot-toast",
+        "stars": 10707
+    },
+    {
+        "repo_name": "hluk/CopyQ",
+        "stars": 10624
+    },
+    {
+        "repo_name": "filecxx/FileCentipede",
+        "stars": 10624
+    },
+    {
+        "repo_name": "phw/peek",
+        "stars": 10548
+    },
+    {
+        "repo_name": "jackyzha0/quartz",
+        "stars": 10356
+    },
+    {
+        "repo_name": "mozilla-firefox/firefox",
+        "stars": 10300
+    },
+    {
+        "repo_name": "glzr-io/glazewm",
+        "stars": 10269
+    },
+    {
+        "repo_name": "gskinner/regexr",
+        "stars": 10247
+    },
+    {
+        "repo_name": "ziahamza/webui-aria2",
+        "stars": 10212
+    },
+    {
+        "repo_name": "File-New-Project/EarTrumpet",
+        "stars": 10113
+    },
+    {
+        "repo_name": "junegunn/fzf.vim",
+        "stars": 10049
+    },
+    {
+        "repo_name": "facebookresearch/pifuhd",
+        "stars": 9738
+    },
+    {
+        "repo_name": "0x7c13/Notepads",
+        "stars": 9647
+    },
+    {
+        "repo_name": "FFmpeg/asm-lessons",
+        "stars": 9378
+    },
+    {
+        "repo_name": "jina-ai/reader",
+        "stars": 9320
+    },
+    {
+        "repo_name": "niedev/RTranslator",
+        "stars": 9278
+    },
+    {
+        "repo_name": "hrsh7th/nvim-cmp",
+        "stars": 9152
+    },
+    {
+        "repo_name": "schlagmichdoch/PairDrop",
+        "stars": 8983
+    },
+    {
+        "repo_name": "telegraf/telegraf",
+        "stars": 8959
+    },
+    {
+        "repo_name": "a8m/golang-cheat-sheet",
+        "stars": 8730
+    },
+    {
+        "repo_name": "NopeCHALLC/nopecha-extension",
+        "stars": 8707
+    },
+    {
+        "repo_name": "minbrowser/min",
+        "stars": 8701
+    },
+    {
+        "repo_name": "amnezia-vpn/amnezia-client",
+        "stars": 8639
+    },
+    {
+        "repo_name": "veracrypt/VeraCrypt",
+        "stars": 8533
+    },
+    {
+        "repo_name": "Abdenasser/neohtop",
+        "stars": 8473
+    },
+    {
+        "repo_name": "mulaRahul/keyviz",
+        "stars": 8436
+    },
+    {
+        "repo_name": "nvim-tree/nvim-tree.lua",
+        "stars": 8138
+    },
+    {
+        "repo_name": "wbthomason/packer.nvim",
+        "stars": 8074
+    },
+    {
+        "repo_name": "bepass-org/oblivion-desktop",
+        "stars": 8072
+    },
+    {
+        "repo_name": "BornToBeRoot/NETworkManager",
+        "stars": 7683
+    },
+    {
+        "repo_name": "alyssaxuu/omni",
+        "stars": 7644
+    },
+    {
+        "repo_name": "henrypp/simplewall",
+        "stars": 7540
+    },
+    {
+        "repo_name": "xanderfrangos/twinkle-tray",
+        "stars": 7412
+    },
+    {
+        "repo_name": "taniarascia/takenote",
+        "stars": 7078
+    },
+    {
+        "repo_name": "craftzdog/dotfiles-public",
+        "stars": 6894
+    },
+    {
+        "repo_name": "catppuccin/nvim",
+        "stars": 6886
+    },
+    {
+        "repo_name": "axa-group/nlp.js",
+        "stars": 6505
+    },
+    {
+        "repo_name": "academind/react-complete-guide-code",
+        "stars": 6427
+    },
+    {
+        "repo_name": "remotely-save/remotely-save",
+        "stars": 6211
+    },
+    {
+        "repo_name": "yeahhub/Hacking-Security-Ebooks",
+        "stars": 6164
+    },
+    {
+        "repo_name": "jarun/googler",
+        "stars": 6152
+    },
+    {
+        "repo_name": "agmmnn/awesome-blender",
+        "stars": 6101
+    },
+    {
+        "repo_name": "adi1090x/polybar-themes",
+        "stars": 6079
+    },
+    {
+        "repo_name": "glacambre/firenvim",
+        "stars": 5851
+    },
+    {
+        "repo_name": "moudey/Shell",
+        "stars": 5709
+    },
+    {
+        "repo_name": "ramon-victor/freegpt-webui",
+        "stars": 5669
+    },
+    {
+        "repo_name": "dokan-dev/dokany",
+        "stars": 5668
+    },
+    {
+        "repo_name": "Gozargah/Marzban",
+        "stars": 5602
+    },
+    {
+        "repo_name": "sqlchat/sqlchat",
+        "stars": 5477
+    },
+    {
+        "repo_name": "Saghen/blink.cmp",
+        "stars": 5475
+    },
+    {
+        "repo_name": "sadmann7/skateshop",
+        "stars": 5469
+    },
+    {
+        "repo_name": "xtaci/algorithms",
+        "stars": 5419
+    },
+    {
+        "repo_name": "mhinz/vim-startify",
+        "stars": 5371
+    },
+    {
+        "repo_name": "kando-menu/kando",
+        "stars": 5120
+    },
+    {
+        "repo_name": "sindrets/diffview.nvim",
+        "stars": 5023
+    },
+    {
+        "repo_name": "p1ngul1n0/blackbird",
+        "stars": 4953
+    },
+    {
+        "repo_name": "wkentaro/gdown",
+        "stars": 4932
+    },
+    {
+        "repo_name": "cjhutto/vaderSentiment",
+        "stars": 4847
+    },
+    {
+        "repo_name": "hengyoush/kyanos",
+        "stars": 4826
+    },
+    {
+        "repo_name": "ParisNeo/lollms-webui",
+        "stars": 4761
+    },
+    {
+        "repo_name": "cugu/awesome-forensics",
+        "stars": 4642
+    },
+    {
+        "repo_name": "rakshasa/rtorrent",
+        "stars": 4572
+    },
+    {
+        "repo_name": "scottrogowski/code2flow",
+        "stars": 4437
+    },
+    {
+        "repo_name": "ChrisTitusTech/linutil",
+        "stars": 4437
+    },
+    {
+        "repo_name": "mpvnet-player/mpv.net",
+        "stars": 4422
+    },
+    {
+        "repo_name": "hugomd/parrot.live",
+        "stars": 4291
+    },
+    {
+        "repo_name": "vivek9patel/vivek9patel.github.io",
+        "stars": 4223
+    },
+    {
+        "repo_name": "johnlindquist/kit",
+        "stars": 4116
+    },
+    {
+        "repo_name": "ading2210/linuxpdf",
+        "stars": 4115
+    },
+    {
+        "repo_name": "akinsho/bufferline.nvim",
+        "stars": 4097
+    },
+    {
+        "repo_name": "code-charity/youtube",
+        "stars": 4038
+    },
+    {
+        "repo_name": "gh0stzk/dotfiles",
+        "stars": 4034
+    },
+    {
+        "repo_name": "jackMort/ChatGPT.nvim",
+        "stars": 4010
+    },
+    {
+        "repo_name": "permissionlesstech/bitchat-android",
+        "stars": 4000
+    },
+    {
+        "repo_name": "ansh/jiffyreader-public-archive",
+        "stars": 3977
+    },
+    {
+        "repo_name": "joshdick/onedark.vim",
+        "stars": 3971
+    },
+    {
+        "repo_name": "ModernFlyouts-Community/ModernFlyouts",
+        "stars": 3926
+    },
+    {
+        "repo_name": "ThePrimeagen/init.lua",
+        "stars": 3867
+    },
+    {
+        "repo_name": "UB-Mannheim/tesseract",
+        "stars": 3839
+    },
+    {
+        "repo_name": "elenapan/dotfiles",
+        "stars": 3814
+    },
+    {
+        "repo_name": "zeman/perfmap",
+        "stars": 3783
+    },
+    {
+        "repo_name": "EdenEast/nightfox.nvim",
+        "stars": 3760
+    },
+    {
+        "repo_name": "wojtekmaj/react-calendar",
+        "stars": 3753
+    },
+    {
+        "repo_name": "fireship-io/fireship.io",
+        "stars": 3745
+    },
+    {
+        "repo_name": "ading2210/doompdf",
+        "stars": 3641
+    },
+    {
+        "repo_name": "gaubert/gmvault",
+        "stars": 3618
+    },
+    {
+        "repo_name": "pyload/pyload",
+        "stars": 3605
+    },
+    {
+        "repo_name": "xtekky/chatgpt-clone",
+        "stars": 3536
+    },
+    {
+        "repo_name": "hotheadhacker/awesome-selfhost-docker",
+        "stars": 3523
+    },
+    {
+        "repo_name": "mhogomchungu/media-downloader",
+        "stars": 3488
+    },
+    {
+        "repo_name": "nextcloud/desktop",
+        "stars": 3446
+    },
+    {
+        "repo_name": "Kagami/ffmpeg.js",
+        "stars": 3435
+    },
+    {
+        "repo_name": "deepjyoti30/ytmdl",
+        "stars": 3394
+    },
+    {
+        "repo_name": "AyuGram/AyuGramDesktop",
+        "stars": 3374
+    },
+    {
+        "repo_name": "tirthajyoti/Machine-Learning-with-Python",
+        "stars": 3269
+    },
+    {
+        "repo_name": "TalalAlrawajfeh/mathematics-roadmap",
+        "stars": 3220
+    },
+    {
+        "repo_name": "fxsound2/fxsound-app",
+        "stars": 3152
+    },
+    {
+        "repo_name": "jonom/jquery-focuspoint",
+        "stars": 3127
+    },
+    {
+        "repo_name": "lin-ycv/EverythingPowerToys",
+        "stars": 3111
+    },
+    {
+        "repo_name": "SeaDve/Kooha",
+        "stars": 3055
+    },
+    {
+        "repo_name": "grammyjs/grammY",
+        "stars": 3040
+    },
+    {
+        "repo_name": "urwid/urwid",
+        "stars": 2958
+    },
+    {
+        "repo_name": "dessant/search-by-image",
+        "stars": 2946
+    },
+    {
+        "repo_name": "fleschutz/PowerShell",
+        "stars": 2919
+    },
+    {
+        "repo_name": "ahkscript/awesome-AutoHotkey",
+        "stars": 2902
+    },
+    {
+        "repo_name": "rastikerdar/vazirmatn",
+        "stars": 2812
+    },
+    {
+        "repo_name": "spyglass-search/spyglass",
+        "stars": 2714
+    },
+    {
+        "repo_name": "jurplel/qView",
+        "stars": 2651
+    },
+    {
+        "repo_name": "tameemsafi/typewriterjs",
+        "stars": 2639
+    },
+    {
+        "repo_name": "obsidianmd/obsidian-clipper",
+        "stars": 2632
+    },
+    {
+        "repo_name": "tomasklaen/uosc",
+        "stars": 2610
+    },
+    {
+        "repo_name": "polybar/polybar-scripts",
+        "stars": 2596
+    },
+    {
+        "repo_name": "romgrk/barbar.nvim",
+        "stars": 2591
+    },
+    {
+        "repo_name": "veeso/termscp",
+        "stars": 2587
+    },
+    {
+        "repo_name": "bczsalba/pytermgui",
+        "stars": 2525
+    },
+    {
+        "repo_name": "radix-ui/icons",
+        "stars": 2524
+    },
+    {
+        "repo_name": "D3Ext/aesthetic-wallpapers",
+        "stars": 2497
+    },
+    {
+        "repo_name": "benawad/vsinder",
+        "stars": 2495
+    },
+    {
+        "repo_name": "lovasoa/whitebophir",
+        "stars": 2477
+    },
+    {
+        "repo_name": "TheTumultuousUnicornOfDarkness/CPU-X",
+        "stars": 2448
+    },
+    {
+        "repo_name": "Bismuth-Forge/bismuth",
+        "stars": 2434
+    },
+    {
+        "repo_name": "ErrorFlynn/ytdlp-interface",
+        "stars": 2338
+    },
+    {
+        "repo_name": "ItIsMeCall911/Awesome-Telegram-OSINT",
+        "stars": 2335
+    },
+    {
+        "repo_name": "glzr-io/zebar",
+        "stars": 2334
+    },
+    {
+        "repo_name": "vmware/pyvmomi",
+        "stars": 2279
+    },
+    {
+        "repo_name": "hastagAB/Awesome-Python-Scripts",
+        "stars": 2278
+    },
+    {
+        "repo_name": "zasper-io/zasper",
+        "stars": 2260
+    },
+    {
+        "repo_name": "n-riesco/ijavascript",
+        "stars": 2247
+    },
+    {
+        "repo_name": "pit-ray/win-vind",
+        "stars": 2181
+    },
+    {
+        "repo_name": "codestoryai/aide",
+        "stars": 2177
+    },
+    {
+        "repo_name": "emcf/engshell",
+        "stars": 2165
+    },
+    {
+        "repo_name": "toolleeo/awesome-cli-apps-in-a-csv",
+        "stars": 2163
+    },
+    {
+        "repo_name": "openbullet/OpenBullet2",
+        "stars": 2138
+    },
+    {
+        "repo_name": "kannagi0303/yt-dlp-gui",
+        "stars": 2127
+    },
+    {
+        "repo_name": "wei/socialify",
+        "stars": 2125
+    },
+    {
+        "repo_name": "taniarascia/taniarascia.com",
+        "stars": 2104
+    },
+    {
+        "repo_name": "vim-airline/vim-airline-themes",
+        "stars": 2079
+    },
+    {
+        "repo_name": "rayenghanmi/RyTuneX",
+        "stars": 2067
+    },
+    {
+        "repo_name": "cgsecurity/testdisk",
+        "stars": 2050
+    },
+    {
+        "repo_name": "theJayTea/WritingTools",
+        "stars": 1993
+    },
+    {
+        "repo_name": "joschan21/quill",
+        "stars": 1983
+    },
+    {
+        "repo_name": "stevearc/dressing.nvim",
+        "stars": 1983
+    },
+    {
+        "repo_name": "Epodonios/v2ray-configs",
+        "stars": 1971
+    },
+    {
+        "repo_name": "kkrypt0nn/wordlists",
+        "stars": 1960
+    },
+    {
+        "repo_name": "zombieFox/nightTab",
+        "stars": 1955
+    },
+    {
+        "repo_name": "ThioJoe/Windows-Super-God-Mode",
+        "stars": 1945
+    },
+    {
+        "repo_name": "PolyMC/PolyMC",
+        "stars": 1928
+    },
+    {
+        "repo_name": "telegram-sms/telegram-sms",
+        "stars": 1886
+    },
+    {
+        "repo_name": "adrianhajdin/project_next13_car_showcase",
+        "stars": 1886
+    },
+    {
+        "repo_name": "Mrinank-Bhowmick/python-beginner-projects",
+        "stars": 1883
+    },
+    {
+        "repo_name": "prettier/vim-prettier",
+        "stars": 1834
+    },
+    {
+        "repo_name": "snibox/snibox",
+        "stars": 1806
+    },
+    {
+        "repo_name": "fawazahmed0/exchange-api",
+        "stars": 1774
+    },
+    {
+        "repo_name": "Und3rf10w/kali-anonsurf",
+        "stars": 1769
+    },
+    {
+        "repo_name": "Ruben2776/PicView",
+        "stars": 1766
+    },
+    {
+        "repo_name": "kraanzu/smassh",
+        "stars": 1740
+    },
+    {
+        "repo_name": "StellarSand/privacy-settings",
+        "stars": 1686
+    },
+    {
+        "repo_name": "karthikmudunuri/eldoraui",
+        "stars": 1685
+    },
+    {
+        "repo_name": "Make-md/makemd",
+        "stars": 1682
+    },
+    {
+        "repo_name": "jimmy201602/webterminal",
+        "stars": 1680
+    },
+    {
+        "repo_name": "UltimMC/Launcher",
+        "stars": 1658
+    },
+    {
+        "repo_name": "scambier/obsidian-omnisearch",
+        "stars": 1656
+    },
+    {
+        "repo_name": "1amSimp1e/dots",
+        "stars": 1591
+    },
+    {
+        "repo_name": "joshgeller/react-redux-jwt-auth-example",
+        "stars": 1575
+    },
+    {
+        "repo_name": "amrzv/awesome-colab-notebooks",
+        "stars": 1572
+    },
+    {
+        "repo_name": "Ottodix/Eole-foobar-theme",
+        "stars": 1571
+    },
+    {
+        "repo_name": "react-tags/react-tags",
+        "stars": 1550
+    },
+    {
+        "repo_name": "MortezaBashsiz/CFScanner",
+        "stars": 1548
+    },
+    {
+        "repo_name": "koaning/drawdata",
+        "stars": 1546
+    },
+    {
+        "repo_name": "Vonng/Capslock",
+        "stars": 1526
+    },
+    {
+        "repo_name": "camenduru/text-to-video-synthesis-colab",
+        "stars": 1515
+    },
+    {
+        "repo_name": "yu4u/age-gender-estimation",
+        "stars": 1512
+    },
+    {
+        "repo_name": "zevv/bucklespring",
+        "stars": 1499
+    },
+    {
+        "repo_name": "xsalazar/emoji-kitchen",
+        "stars": 1489
+    },
+    {
+        "repo_name": "redtrillix/SpaceSniffer",
+        "stars": 1465
+    },
+    {
+        "repo_name": "m4tt72/terminal",
+        "stars": 1460
+    },
+    {
+        "repo_name": "vbd/Fieldnotes",
+        "stars": 1455
+    },
+    {
+        "repo_name": "miziomon/awesome-wordpress",
+        "stars": 1455
+    },
+    {
+        "repo_name": "x0uid/SpotifyAdBlock",
+        "stars": 1410
+    },
+    {
+        "repo_name": "paranoidninja/CarbonCopy",
+        "stars": 1400
+    },
+    {
+        "repo_name": "dyhkwong/Exclave",
+        "stars": 1395
+    },
+    {
+        "repo_name": "aleskxyz/reality-ezpz",
+        "stars": 1380
+    },
+    {
+        "repo_name": "ecosse3/nvim",
+        "stars": 1374
+    },
+    {
+        "repo_name": "adrianhajdin/project_openai_codex",
+        "stars": 1373
+    },
+    {
+        "repo_name": "SimonSchubert/LinuxCommandLibrary",
+        "stars": 1306
+    },
+    {
+        "repo_name": "oscarmorrison/md-page",
+        "stars": 1304
+    },
+    {
+        "repo_name": "xiv3r/Burpsuite-Professional",
+        "stars": 1279
+    },
+    {
+        "repo_name": "simsong/bulk_extractor",
+        "stars": 1276
+    },
+    {
+        "repo_name": "zoni/obsidian-export",
+        "stars": 1247
+    },
+    {
+        "repo_name": "irzyxa/Volume2",
+        "stars": 1174
+    },
+    {
+        "repo_name": "giantpinkrobots/varia",
+        "stars": 1168
+    },
+    {
+        "repo_name": "persian-tools/persian-tools",
+        "stars": 1148
+    },
+    {
+        "repo_name": "CosmicNvim/CosmicNvim",
+        "stars": 1138
+    },
+    {
+        "repo_name": "pechorin/any-jump.vim",
+        "stars": 1124
+    },
+    {
+        "repo_name": "literallycanvas/literallycanvas",
+        "stars": 1117
+    },
+    {
+        "repo_name": "msasanmh/DNSveil",
+        "stars": 1109
+    },
+    {
+        "repo_name": "barnamenevisi/free-resources",
+        "stars": 1096
+    },
+    {
+        "repo_name": "franciscoBSalgueiro/en-croissant",
+        "stars": 1089
+    },
+    {
+        "repo_name": "fn2006/PollyMC",
+        "stars": 1073
+    },
+    {
+        "repo_name": "adrianhajdin/project_music_player",
+        "stars": 1067
+    },
+    {
+        "repo_name": "uTox/uTox",
+        "stars": 1066
+    },
+    {
+        "repo_name": "MIATECHPARTNERS/PromptChains",
+        "stars": 1061
+    },
+    {
+        "repo_name": "spyder-ide/qtpy",
+        "stars": 1060
+    },
+    {
+        "repo_name": "7thSamurai/steganography",
+        "stars": 1053
+    },
+    {
+        "repo_name": "TfTHacker/DashboardPlusPlus",
+        "stars": 1043
+    },
+    {
+        "repo_name": "deepjyoti30/ytmdl-web-v2",
+        "stars": 1023
+    },
+    {
+        "repo_name": "QwenLM/Qwen2.5-Math",
+        "stars": 1017
+    },
+    {
+        "repo_name": "kelleyma49/PSFzf",
+        "stars": 1006
+    },
+    {
+        "repo_name": "joschan21/nextjs-realtime-chat",
+        "stars": 1004
+    },
+    {
+        "repo_name": "inloop/sqlite-viewer",
+        "stars": 995
+    },
+    {
+        "repo_name": "jdhitsolutions/PSScriptTools",
+        "stars": 976
+    },
+    {
+        "repo_name": "Wikidepia/InstaFix",
+        "stars": 970
+    },
+    {
+        "repo_name": "catgoose/nvim-colorizer.lua",
+        "stars": 946
+    },
+    {
+        "repo_name": "Robbendebiene/Gesturefy",
+        "stars": 934
+    },
+    {
+        "repo_name": "tg12/gpt_jailbreak_status",
+        "stars": 931
+    },
+    {
+        "repo_name": "Zenda-Cross/vega-app",
+        "stars": 923
+    },
+    {
+        "repo_name": "cunjian/pytorch_face_landmark",
+        "stars": 901
+    },
+    {
+        "repo_name": "artart222/CodeArt",
+        "stars": 900
+    },
+    {
+        "repo_name": "SusmithKrishnan/torghost",
+        "stars": 900
+    },
+    {
+        "repo_name": "zerotier/awesome-zerotier",
+        "stars": 885
+    },
+    {
+        "repo_name": "smplayer-dev/smplayer",
+        "stars": 874
+    },
+    {
+        "repo_name": "lemnos/tt",
+        "stars": 871
+    },
+    {
+        "repo_name": "EslaMx7/ScreenTask",
+        "stars": 865
+    },
+    {
+        "repo_name": "iconify/icon-sets",
+        "stars": 862
+    },
+    {
+        "repo_name": "MycroftAI/mimic1",
+        "stars": 860
+    },
+    {
+        "repo_name": "adrianhajdin/project_metaverse",
+        "stars": 859
+    },
+    {
+        "repo_name": "markodenic/awesome-tech-blogs",
+        "stars": 849
+    },
+    {
+        "repo_name": "xvvvyz/tilde",
+        "stars": 841
+    },
+    {
+        "repo_name": "hugomd/ascii-live",
+        "stars": 838
+    },
+    {
+        "repo_name": "brufdev/many-notes",
+        "stars": 816
+    },
+    {
+        "repo_name": "ThePrimeagen/git-worktree.nvim",
+        "stars": 808
+    },
+    {
+        "repo_name": "jadijadi/gittutorial",
+        "stars": 804
+    },
+    {
+        "repo_name": "delbaoliveira/website",
+        "stars": 797
+    },
+    {
+        "repo_name": "rajucs/Book-For-Programmers",
+        "stars": 775
+    },
+    {
+        "repo_name": "AdepojuJeremy/CUDA-120-DAYS--CHALLENGE",
+        "stars": 767
+    },
+    {
+        "repo_name": "Soroushnk/Astro",
+        "stars": 753
+    },
+    {
+        "repo_name": "re50urces/Awesome-AI",
+        "stars": 747
+    },
+    {
+        "repo_name": "ShinoKana/multipleWindow3dScene",
+        "stars": 733
+    },
+    {
+        "repo_name": "gniziemazity/self-driving-car",
+        "stars": 732
+    },
+    {
+        "repo_name": "codebucks27/Nextjs-tailwindcss-blog-template",
+        "stars": 730
+    },
+    {
+        "repo_name": "PowerShell/PowerShellEditorServices",
+        "stars": 718
+    },
+    {
+        "repo_name": "tgscan-dev/tgscan",
+        "stars": 712
+    },
+    {
+        "repo_name": "kepano/clipper-templates",
+        "stars": 709
+    },
+    {
+        "repo_name": "ericmurphyxyz/dotfiles",
+        "stars": 706
+    },
+    {
+        "repo_name": "jaku/SnapCameraPreservation",
+        "stars": 693
+    },
+    {
+        "repo_name": "psaumur/CCNA_Course_Notes",
+        "stars": 686
+    },
+    {
+        "repo_name": "dflook/python-minifier",
+        "stars": 679
+    },
+    {
+        "repo_name": "erickutcher/httpdownloader",
+        "stars": 679
+    },
+    {
+        "repo_name": "Musixal/Rathole-Tunnel",
+        "stars": 674
+    },
+    {
+        "repo_name": "adrianhajdin/project_nextjs13_flexibble",
+        "stars": 658
+    },
+    {
+        "repo_name": "dreamsofcode-io/goprojects",
+        "stars": 609
+    },
+    {
+        "repo_name": "Shatur/neovim-session-manager",
+        "stars": 599
+    },
+    {
+        "repo_name": "VapourNvim/VapourNvim",
+        "stars": 561
+    },
+    {
+        "repo_name": "lukecav/awesome-wp-developer-tools",
+        "stars": 556
+    },
+    {
+        "repo_name": "fireship-io/229-multi-level-dropdown",
+        "stars": 556
+    },
+    {
+        "repo_name": "raindropio/desktop",
+        "stars": 551
+    },
+    {
+        "repo_name": "jayharris/dotfiles-windows",
+        "stars": 546
+    },
+    {
+        "repo_name": "Drugoy/Autohotkey-scripts-.ahk",
+        "stars": 545
+    },
+    {
+        "repo_name": "MarcAnt01/Fluent-Screen-Recorder",
+        "stars": 540
+    },
+    {
+        "repo_name": "DmytroVasin/DrawPen",
+        "stars": 537
+    },
+    {
+        "repo_name": "mishakorzik/MailFinder",
+        "stars": 526
+    },
+    {
+        "repo_name": "tanabe/markdown-live-preview",
+        "stars": 524
+    },
+    {
+        "repo_name": "Ekultek/Pybelt",
+        "stars": 518
+    },
+    {
+        "repo_name": "prateekmedia/pstube",
+        "stars": 513
+    },
+    {
+        "repo_name": "ChrisCavs/t-writer.js",
+        "stars": 513
+    },
+    {
+        "repo_name": "mumu-lhl/Ciyue",
+        "stars": 506
+    },
+    {
+        "repo_name": "hlaueriksson/awesome-powertoys-run-plugins",
+        "stars": 494
+    },
+    {
+        "repo_name": "maaslalani/typer",
+        "stars": 486
+    },
+    {
+        "repo_name": "lgg/awesome-keepass",
+        "stars": 482
+    },
+    {
+        "repo_name": "lin-ycv/EverythingCommandPalette",
+        "stars": 480
+    },
+    {
+        "repo_name": "occivink/mpv-scripts",
+        "stars": 469
+    },
+    {
+        "repo_name": "scambier/obsidian-text-extractor",
+        "stars": 468
+    },
+    {
+        "repo_name": "Argon-/mpv-config",
+        "stars": 442
+    },
+    {
+        "repo_name": "smkalami/prompt-decorators",
+        "stars": 438
+    },
+    {
+        "repo_name": "mermeroo/V2RAY-CLASH-BASE64-Subscription.Links",
+        "stars": 437
+    },
+    {
+        "repo_name": "cvzi/telegram-bot-cloudflare",
+        "stars": 428
+    },
+    {
+        "repo_name": "obsidian-community/web-clipper-templates",
+        "stars": 427
+    },
+    {
+        "repo_name": "thedemons/opentele",
+        "stars": 414
+    },
+    {
+        "repo_name": "BKSalman/ytdlp-gui",
+        "stars": 414
+    },
+    {
+        "repo_name": "OlegWock/anori",
+        "stars": 411
+    },
+    {
+        "repo_name": "orev/dpst-control",
+        "stars": 406
+    },
+    {
+        "repo_name": "t3dotgg/chirp",
+        "stars": 396
+    },
+    {
+        "repo_name": "gordicaleksa/pytorch-deepdream",
+        "stars": 393
+    },
+    {
+        "repo_name": "quicksnip-dev/quicksnip",
+        "stars": 391
+    },
+    {
+        "repo_name": "tailwindcomponents/cheatsheet",
+        "stars": 389
+    },
+    {
+        "repo_name": "wojtekmaj/react-clock",
+        "stars": 386
+    },
+    {
+        "repo_name": "hl2guide/better-mpv-config",
+        "stars": 382
+    },
+    {
+        "repo_name": "Neverous/efibooteditor",
+        "stars": 374
+    },
+    {
+        "repo_name": "petereigenschink/steganography.js",
+        "stars": 370
+    },
+    {
+        "repo_name": "AghayeCoder/tx-ui",
+        "stars": 367
+    },
+    {
+        "repo_name": "natecraddock/workspaces.nvim",
+        "stars": 364
+    },
+    {
+        "repo_name": "mattab/trello-backup",
+        "stars": 362
+    },
+    {
+        "repo_name": "PrateekKumarSingh/Graphical",
+        "stars": 360
+    },
+    {
+        "repo_name": "creotiv/object_detection_projects",
+        "stars": 358
+    },
+    {
+        "repo_name": "QuixiAI/dolphin-system-messages",
+        "stars": 352
+    },
+    {
+        "repo_name": "programmerhat/vim-online-editor",
+        "stars": 351
+    },
+    {
+        "repo_name": "dejwid/ecommerce-front",
+        "stars": 343
+    },
+    {
+        "repo_name": "wolandark/wim",
+        "stars": 337
+    },
+    {
+        "repo_name": "olrenso/obsidian-home-tab",
+        "stars": 326
+    },
+    {
+        "repo_name": "yaseenmustapha/nextjs14-app",
+        "stars": 323
+    },
+    {
+        "repo_name": "bostrot/PowerToysRunPluginWinget",
+        "stars": 319
+    },
+    {
+        "repo_name": "osintambition/Awesome-Browser-Extensions-for-OSINT",
+        "stars": 308
+    },
+    {
+        "repo_name": "CogentRedTester/mpv-file-browser",
+        "stars": 293
+    },
+    {
+        "repo_name": "jhochwald/PowerShell-collection",
+        "stars": 292
+    },
+    {
+        "repo_name": "SaboZhang/EasyTidy",
+        "stars": 291
+    },
+    {
+        "repo_name": "CogentRedTester/mpv-scripts",
+        "stars": 284
+    },
+    {
+        "repo_name": "stevezease/tailwind-converter",
+        "stars": 282
+    },
+    {
+        "repo_name": "thqby/vscode-autohotkey2-lsp",
+        "stars": 272
+    },
+    {
+        "repo_name": "luciopaiva/witchcraft",
+        "stars": 271
+    },
+    {
+        "repo_name": "PurpleI2P/i2pd-android",
+        "stars": 263
+    },
+    {
+        "repo_name": "ultrafunkamsterdam/AnonSurf",
+        "stars": 261
+    },
+    {
+        "repo_name": "waaverecords/PowerToys-Run-Spotify",
+        "stars": 261
+    },
+    {
+        "repo_name": "ynshung/better-yt-shorts",
+        "stars": 260
+    },
+    {
+        "repo_name": "nanotee/zoxide.vim",
+        "stars": 253
+    },
+    {
+        "repo_name": "catppuccin/nilesoft-shell",
+        "stars": 250
+    },
+    {
+        "repo_name": "crusj/bookmarks.nvim",
+        "stars": 240
+    },
+    {
+        "repo_name": "kimfetti/Videos",
+        "stars": 228
+    },
+    {
+        "repo_name": "securefolderfs-community/SecureFolderFS",
+        "stars": 227
+    },
+    {
+        "repo_name": "themefisher/bookworm-light-nextjs",
+        "stars": 226
+    },
+    {
+        "repo_name": "WebDevSimplified/youtube-video-player-clone",
+        "stars": 226
+    },
+    {
+        "repo_name": "mosh-hamedani/next-course",
+        "stars": 216
+    },
+    {
+        "repo_name": "ThioJoe/F-Key-Sender",
+        "stars": 208
+    },
+    {
+        "repo_name": "Aveek-Saha/DuskPlayer",
+        "stars": 205
+    },
+    {
+        "repo_name": "alvarosevilla95/luatab.nvim",
+        "stars": 205
+    },
+    {
+        "repo_name": "seanwu1105/vscode-qt-for-python",
+        "stars": 201
+    },
+    {
+        "repo_name": "stax76/mpv-scripts",
+        "stars": 199
+    },
+    {
+        "repo_name": "Cube9999/vi",
+        "stars": 193
+    },
+    {
+        "repo_name": "meowtec/audio-cutter",
+        "stars": 193
+    },
+    {
+        "repo_name": "elder-plinius/STEGOSAURUS-WRECKS",
+        "stars": 188
+    },
+    {
+        "repo_name": "ParsaKSH/TAQ-BOSTAN",
+        "stars": 188
+    },
+    {
+        "repo_name": "karim23657/Persian-tts-coqui",
+        "stars": 187
+    },
+    {
+        "repo_name": "ParisNeo/Gpt4All-webui",
+        "stars": 187
+    },
+    {
+        "repo_name": "codebucks27/Nextjs-contentlayer-blog",
+        "stars": 186
+    },
+    {
+        "repo_name": "jonniek/mpv-scripts",
+        "stars": 177
+    },
+    {
+        "repo_name": "aziis98/mup",
+        "stars": 176
+    },
+    {
+        "repo_name": "srazi/Saaghar",
+        "stars": 169
+    },
+    {
+        "repo_name": "8LWXpg/PowerToysRun-ProcessKiller",
+        "stars": 168
+    },
+    {
+        "repo_name": "AnonCatalyst/Coeus-OSINT-ToolBox",
+        "stars": 168
+    },
+    {
+        "repo_name": "MhdiTaheri/V2rayCollector_Py",
+        "stars": 165
+    },
+    {
+        "repo_name": "hpavlo/Rememory",
+        "stars": 164
+    },
+    {
+        "repo_name": "milad-azami/crm",
+        "stars": 159
+    },
+    {
+        "repo_name": "timeToCode-ali/nextjs-tutorial",
+        "stars": 153
+    },
+    {
+        "repo_name": "nbelyh/editsvgcode",
+        "stars": 150
+    },
+    {
+        "repo_name": "brothersincode/virastar",
+        "stars": 140
+    },
+    {
+        "repo_name": "8LWXpg/ptr",
+        "stars": 135
+    },
+    {
+        "repo_name": "Kwinshadow/TelegramV2rayCollector",
+        "stars": 132
+    },
+    {
+        "repo_name": "rogerperkin/network-programmability",
+        "stars": 128
+    },
+    {
+        "repo_name": "developedbyed/fullstack-next",
+        "stars": 125
+    },
+    {
+        "repo_name": "fannheyward/coc-react-refactor",
+        "stars": 125
+    },
+    {
+        "repo_name": "jtpio/trello-full-backup",
+        "stars": 123
+    },
+    {
+        "repo_name": "8LWXpg/PowerToysRun-GitHubRepo",
+        "stars": 121
+    },
+    {
+        "repo_name": "WebDevSimplified/react-note-taking-app",
+        "stars": 121
+    },
+    {
+        "repo_name": "NurioHin/mpv-bookmarker",
+        "stars": 120
+    },
+    {
+        "repo_name": "nicknochnack/StableDiffusionApp",
+        "stars": 120
+    },
+    {
+        "repo_name": "powercode/PSEverything",
+        "stars": 118
+    },
+    {
+        "repo_name": "secureyourself7/python-keylogger",
+        "stars": 117
+    },
+    {
+        "repo_name": "dvingerh/tb-vol-scroll",
+        "stars": 117
+    },
+    {
+        "repo_name": "maverick0x07/shadowlink",
+        "stars": 116
+    },
+    {
+        "repo_name": "Erriez/pyside6-getting-started",
+        "stars": 115
+    },
+    {
+        "repo_name": "nikhiljohn10/telegram-bot-worker",
+        "stars": 115
+    },
+    {
+        "repo_name": "austinjoyal/haar-cascade-files",
+        "stars": 114
+    },
+    {
+        "repo_name": "pixegami/nextjs-blog-tutorial",
+        "stars": 113
+    },
+    {
+        "repo_name": "romansndlr/react-vite-realworld-example-app",
+        "stars": 113
+    },
+    {
+        "repo_name": "suurjaak/InputScope",
+        "stars": 110
+    },
+    {
+        "repo_name": "CoreyHayward/PowerToys-Run-InputTyper",
+        "stars": 110
+    },
+    {
+        "repo_name": "VahidN/EnglishToPersianDictionaries",
+        "stars": 108
+    },
+    {
+        "repo_name": "kapehe-ok/next-sanity-test",
+        "stars": 104
+    },
+    {
+        "repo_name": "cyrus-lang/Cyrus",
+        "stars": 100
+    },
+    {
+        "repo_name": "EvolveBeyond/NvPak",
+        "stars": 100
+    },
+    {
+        "repo_name": "goxray/desktop",
+        "stars": 98
+    },
+    {
+        "repo_name": "skmedix/SKlauncher",
+        "stars": 98
+    },
+    {
+        "repo_name": "ma-shamshiri/Pacman-Game",
+        "stars": 95
+    },
+    {
+        "repo_name": "RubicBG/Nilesoft-Shell-Snippets",
+        "stars": 94
+    },
+    {
+        "repo_name": "ahmadomar/ScreenTask",
+        "stars": 93
+    },
+    {
+        "repo_name": "fannheyward/coc-styled-components",
+        "stars": 93
+    },
+    {
+        "repo_name": "Kagami/mpv_slicing",
+        "stars": 87
+    },
+    {
+        "repo_name": "rafi007akhtar/CSE-resources",
+        "stars": 86
+    },
+    {
+        "repo_name": "versa-syahptr/winotify",
+        "stars": 85
+    },
+    {
+        "repo_name": "raeleus/AHK-Macro-Recorder",
+        "stars": 85
+    },
+    {
+        "repo_name": "HyatMyat4/HyatMyat_Profiol",
+        "stars": 85
+    },
+    {
+        "repo_name": "akmadan/Emotion_Detection_CNN",
+        "stars": 84
+    },
+    {
+        "repo_name": "karim23657/awesome-Persian-Speech",
+        "stars": 83
+    },
+    {
+        "repo_name": "GroggyOtter/ahkv2_definition_rewrite",
+        "stars": 82
+    },
+    {
+        "repo_name": "jadijadi/developer-roadmap",
+        "stars": 77
+    },
+    {
+        "repo_name": "BazzaCuda/CustomMenu",
+        "stars": 76
+    },
+    {
+        "repo_name": "ArmoredColony/ARMORED-Toolkit",
+        "stars": 76
+    },
+    {
+        "repo_name": "jadijadi/xo",
+        "stars": 76
+    },
+    {
+        "repo_name": "nak0823/AccountChecker",
+        "stars": 75
+    },
+    {
+        "repo_name": "abroshan39/ghazal",
+        "stars": 75
+    },
+    {
+        "repo_name": "r7perezyera/Cisco-IOS-Command-CheatSheets",
+        "stars": 74
+    },
+    {
+        "repo_name": "kevinlekiller/mpv_scripts",
+        "stars": 69
+    },
+    {
+        "repo_name": "almogtavor/static-hands",
+        "stars": 68
+    },
+    {
+        "repo_name": "NamiraNet/namira-core",
+        "stars": 67
+    },
+    {
+        "repo_name": "Myzel394/awesome-alternative-frontends",
+        "stars": 67
+    },
+    {
+        "repo_name": "teal33t/osint-notes",
+        "stars": 66
+    },
+    {
+        "repo_name": "NeuralNine/drawing-classifier",
+        "stars": 64
+    },
+    {
+        "repo_name": "Mahdi-Hazrati/baskon.ir",
+        "stars": 63
+    },
+    {
+        "repo_name": "karaketir16/file2video",
+        "stars": 61
+    },
+    {
+        "repo_name": "microsoft/CmdPalGitHubExtension",
+        "stars": 59
+    },
+    {
+        "repo_name": "refact0r/sidefox",
+        "stars": 57
+    },
+    {
+        "repo_name": "CogentRedTester/mpv-search-page",
+        "stars": 56
+    },
+    {
+        "repo_name": "code3-dev/foxcloud",
+        "stars": 55
+    },
+    {
+        "repo_name": "SimpleCodingTutorials/Tutorials",
+        "stars": 52
+    },
+    {
+        "repo_name": "alikinvv/minimal-player",
+        "stars": 50
+    },
+    {
+        "repo_name": "amirmalek0/E-Commerce-Telegram-Bot",
+        "stars": 48
+    },
+    {
+        "repo_name": "jadijadi/aibook",
+        "stars": 47
+    },
+    {
+        "repo_name": "Borosan/lpic3book",
+        "stars": 47
+    },
+    {
+        "repo_name": "Mikhail22/drag-scroll--autohotkey",
+        "stars": 46
+    },
+    {
+        "repo_name": "tsoding/autocell",
+        "stars": 46
+    },
+    {
+        "repo_name": "grocid/mistlur",
+        "stars": 45
+    },
+    {
+        "repo_name": "CogentRedTester/mpv-scroll-list",
+        "stars": 45
+    },
+    {
+        "repo_name": "Kolandone/Selector",
+        "stars": 42
+    },
+    {
+        "repo_name": "hlaueriksson/Community.PowerToys.Run.Plugins",
+        "stars": 41
+    },
+    {
+        "repo_name": "telegrambotindonesia/GAS-Lib-v3",
+        "stars": 41
+    },
+    {
+        "repo_name": "cloudy9101/obsidian-image-inserter",
+        "stars": 40
+    },
+    {
+        "repo_name": "ruslanlap/PowerToysRun-Definition",
+        "stars": 39
+    },
+    {
+        "repo_name": "eisenwave/cdecl-plus",
+        "stars": 39
+    },
+    {
+        "repo_name": "jmtornetta/extract-bookmarks",
+        "stars": 39
+    },
+    {
+        "repo_name": "ROBlNET13/pvz",
+        "stars": 38
+    },
+    {
+        "repo_name": "naemazam/Real-time-face-recognition-Using-Facenet",
+        "stars": 38
+    },
+    {
+        "repo_name": "michalleptuch/media-flyout",
+        "stars": 37
+    },
+    {
+        "repo_name": "deepakjayaprakash/Keystroke-Authentication",
+        "stars": 36
+    },
+    {
+        "repo_name": "emxxjnm/nvim",
+        "stars": 36
+    },
+    {
+        "repo_name": "mkellerman/PSTelegramAPI",
+        "stars": 35
+    },
+    {
+        "repo_name": "abyo/nvim-windows",
+        "stars": 34
+    },
+    {
+        "repo_name": "hhlitval/simple-portfolio-template",
+        "stars": 33
+    },
+    {
+        "repo_name": "julianmateu/light-cmd-palette",
+        "stars": 32
+    },
+    {
+        "repo_name": "jadijadi/persianlettercount",
+        "stars": 32
+    },
+    {
+        "repo_name": "Taqiam/BoneLog",
+        "stars": 31
+    },
+    {
+        "repo_name": "nimatrueway/mpv-locatefile-lua-script",
+        "stars": 28
+    },
+    {
+        "repo_name": "Darkdriller/PowerToys-Run-LocalLLm",
+        "stars": 28
+    },
+    {
+        "repo_name": "Mosifree/-FREE2CONFIG",
+        "stars": 26
+    },
+    {
+        "repo_name": "MrAriaNet/Get-IP-Iran",
+        "stars": 25
+    },
+    {
+        "repo_name": "SameerJS6/powertoys-svgl",
+        "stars": 25
+    },
+    {
+        "repo_name": "m-sarabi/cloudflare-telegram-bot",
+        "stars": 25
+    },
+    {
+        "repo_name": "rcmaehl/PowerToysMacros",
+        "stars": 25
+    },
+    {
+        "repo_name": "KrDev0/IDM-Key",
+        "stars": 24
+    },
+    {
+        "repo_name": "ruslanlap/CommunityPowerToysRunPlugin-QuickNotes",
+        "stars": 24
+    },
+    {
+        "repo_name": "frontendweb3/minimalist",
+        "stars": 24
+    },
+    {
+        "repo_name": "syed-ashraf123/mediapipe_face_mesh",
+        "stars": 24
+    },
+    {
+        "repo_name": "safouat/Network-Automation-Toolkit",
+        "stars": 23
+    },
+    {
+        "repo_name": "juwalbose/ThreeJSEndlessRunner3D",
+        "stars": 23
+    },
+    {
+        "repo_name": "github/Spoon-Knife",
+        "stars": 23
+    },
+    {
+        "repo_name": "stretchr/filetypes.js",
+        "stars": 22
+    },
+    {
+        "repo_name": "l0f3n/gk2qp",
+        "stars": 22
+    },
+    {
+        "repo_name": "hayhaydz/MIV",
+        "stars": 22
+    },
+    {
+        "repo_name": "Rustring/PrismLauncher-Cracking-Guide",
+        "stars": 21
+    },
+    {
+        "repo_name": "thisisshihan/mpv.snad",
+        "stars": 20
+    },
+    {
+        "repo_name": "cainhill/WebcamCircle",
+        "stars": 19
+    },
+    {
+        "repo_name": "0vm/twitch-username-checker",
+        "stars": 19
+    },
+    {
+        "repo_name": "gurubobnz/trello-json-viewer",
+        "stars": 18
+    },
+    {
+        "repo_name": "wp-hub/awesome-wordpress",
+        "stars": 18
+    },
+    {
+        "repo_name": "imdanieldev/ImageEditor",
+        "stars": 18
+    },
+    {
+        "repo_name": "MrMendelli/yt-dlp-CLI",
+        "stars": 17
+    },
+    {
+        "repo_name": "PuruVJ/ms-todo-svelte",
+        "stars": 17
+    },
+    {
+        "repo_name": "dylantientcheu/telegram-currency-converter-bot",
+        "stars": 17
+    },
+    {
+        "repo_name": "devbyray/circle-camera",
+        "stars": 16
+    },
+    {
+        "repo_name": "PythonIeda/jichangtuijian",
+        "stars": 15
+    },
+    {
+        "repo_name": "hamidtech/n8n-docker-virtualmin-reverse-proxy",
+        "stars": 14
+    },
+    {
+        "repo_name": "tusharnankani/my-awesome-stars",
+        "stars": 14
+    },
+    {
+        "repo_name": "iamaliybi/face-recognition",
+        "stars": 14
+    },
+    {
+        "repo_name": "iamaliybi/hand-gesture",
+        "stars": 14
+    },
+    {
+        "repo_name": "neta000/emotion_detection_model",
+        "stars": 13
+    },
+    {
+        "repo_name": "aminborna/telegram-server-manager",
+        "stars": 12
+    },
+    {
+        "repo_name": "bo0tzz/ImageBot-ex",
+        "stars": 12
+    },
+    {
+        "repo_name": "DevAndersen/posh-bucket",
+        "stars": 12
+    },
+    {
+        "repo_name": "rsafa/get-latest-tweets",
+        "stars": 12
+    },
+    {
+        "repo_name": "wobsoriano/v-command-palette",
+        "stars": 11
+    },
+    {
+        "repo_name": "Gr-og/KdenSubs",
+        "stars": 11
+    },
+    {
+        "repo_name": "stong/telegram-desktop-decrypt",
+        "stars": 11
+    },
+    {
+        "repo_name": "loteoo/hyperapp-todolist",
+        "stars": 11
+    },
+    {
+        "repo_name": "tsoding/xkcd-indexer",
+        "stars": 11
+    },
+    {
+        "repo_name": "Rayan-Refoua/AHK_ALM",
+        "stars": 10
+    },
+    {
+        "repo_name": "Sn8ow/NoEscape.exe_Virus",
+        "stars": 10
+    },
+    {
+        "repo_name": "Kolandone/Gheymat",
+        "stars": 10
+    },
+    {
+        "repo_name": "SagarPaul007/downloader-api",
+        "stars": 10
+    },
+    {
+        "repo_name": "ruslanlap/PowerToysRun-CheatSheets",
+        "stars": 9
+    },
+    {
+        "repo_name": "karim23657/GAS-Telegram-bot",
+        "stars": 9
+    },
+    {
+        "repo_name": "Kolandone/Kalo-bot",
+        "stars": 8
+    },
+    {
+        "repo_name": "PiByte/piorpath",
+        "stars": 8
+    },
+    {
+        "repo_name": "hhlitval/Production-Dashboard",
+        "stars": 8
+    },
+    {
+        "repo_name": "azinonos/MNIST_DL_Tutorial",
+        "stars": 8
+    },
+    {
+        "repo_name": "CybersamuraiDK/Ethical-Hacking",
+        "stars": 8
+    },
+    {
+        "repo_name": "Shresht7/PowerToysRun-SearchEngines",
+        "stars": 8
+    },
+    {
+        "repo_name": "iparsw/custom-intent",
+        "stars": 8
+    },
+    {
+        "repo_name": "WPMeta/Awesome-WordPress-Plugins",
+        "stars": 8
+    },
+    {
+        "repo_name": "MehdiBaneshiOfficial/RouletteGame",
+        "stars": 7
+    },
+    {
+        "repo_name": "karim23657/Subtr",
+        "stars": 7
+    },
+    {
+        "repo_name": "mannybr/Telegram-Media-Downloader",
+        "stars": 7
+    },
+    {
+        "repo_name": "shadeemerhi/tailwind-next-youtubeui",
+        "stars": 7
+    },
+    {
+        "repo_name": "ibnuh/Flow.Launcher.Plugin.IPDetails",
+        "stars": 6
+    },
+    {
+        "repo_name": "BartSte/dotfiles-windows",
+        "stars": 6
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/sentinalysis",
+        "stars": 6
+    },
+    {
+        "repo_name": "iamaliybi/flappy-bird",
+        "stars": 6
+    },
+    {
+        "repo_name": "naemazam/microprocessor-design-with-Proteus-and-keil",
+        "stars": 6
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/nextjs-realtime-chat",
+        "stars": 5
+    },
+    {
+        "repo_name": "0x0806/wifi-arsenal",
+        "stars": 5
+    },
+    {
+        "repo_name": "aqasemi/powertoys-llm",
+        "stars": 5
+    },
+    {
+        "repo_name": "BlackIQ/tgju-api",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/welcome-card",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/tesla-clone-yt",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/some_git_commands.reminder",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/mp",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/gbflexible",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/powershell.conf",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/FirefoxHomepage",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/CarHub",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/SNS",
+        "stars": 5
+    },
+    {
+        "repo_name": "jsscheller/scrilib",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/hq-wallpaperx",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/mediapipe-face-recognition",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/wfa3.0",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/mpv.conf",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/vimCIFC",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/CarEx",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/nvim",
+        "stars": 5
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/Fourier-for-X-Squared",
+        "stars": 5
+    },
+    {
+        "repo_name": "fzramos/nyan-ff-addon",
+        "stars": 5
+    },
+    {
+        "repo_name": "AlexJankowski/ClipGemAi",
+        "stars": 4
+    },
+    {
+        "repo_name": "ramintheredmn/sway-dotfiles",
+        "stars": 4
+    },
+    {
+        "repo_name": "taha-sayadian/portfolio-html-css",
+        "stars": 4
+    },
+    {
+        "repo_name": "taha-sayadian/healthy",
+        "stars": 4
+    },
+    {
+        "repo_name": "MilosRasic/hammerting-tools",
+        "stars": 4
+    },
+    {
+        "repo_name": "algorithmic-mind/vajeh",
+        "stars": 3
+    },
+    {
+        "repo_name": "donadigo/vscode-inlinepython",
+        "stars": 3
+    },
+    {
+        "repo_name": "ahyaghoubi/telegram-file-bot",
+        "stars": 3
+    },
+    {
+        "repo_name": "rsafa/rsafa.github.io",
+        "stars": 3
+    },
+    {
+        "repo_name": "dgsrz/PowerToysRunRaindrop",
+        "stars": 3
+    },
+    {
+        "repo_name": "taha-sayadian/webkima-2.0",
+        "stars": 3
+    },
+    {
+        "repo_name": "taha-sayadian/recSystem",
+        "stars": 3
+    },
+    {
+        "repo_name": "m0x61h0x64i/weather",
+        "stars": 3
+    },
+    {
+        "repo_name": "evaleries/telegram-cf-chatgpt",
+        "stars": 3
+    },
+    {
+        "repo_name": "naemazam/Base-Converter",
+        "stars": 3
+    },
+    {
+        "repo_name": "wolandark/vimsnake",
+        "stars": 3
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/python-keylogger",
+        "stars": 2
+    },
+    {
+        "repo_name": "patwork/trello-save-attachments",
+        "stars": 2
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/BoneLog",
+        "stars": 2
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/OriginalNameFileDeleter",
+        "stars": 2
+    },
+    {
+        "repo_name": "hhlitval/Money-Manager",
+        "stars": 2
+    },
+    {
+        "repo_name": "karim23657/localResizeIMG-better-ui",
+        "stars": 2
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/p",
+        "stars": 2
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/durable-chat",
+        "stars": 2
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/PyLineCounter",
+        "stars": 2
+    },
+    {
+        "repo_name": "sinaufeuk/Portfolio-Me",
+        "stars": 2
+    },
+    {
+        "repo_name": "hadis98/Go-Rest-API",
+        "stars": 2
+    },
+    {
+        "repo_name": "sinaufeuk/MINISTORE",
+        "stars": 2
+    },
+    {
+        "repo_name": "alirezakhnn/Pharmashift",
+        "stars": 2
+    },
+    {
+        "repo_name": "karim23657/teaching-board",
+        "stars": 2
+    },
+    {
+        "repo_name": "naemazam/Random-Quran-Ayat",
+        "stars": 2
+    },
+    {
+        "repo_name": "naemazam/Markdown-cheatsheet",
+        "stars": 2
+    },
+    {
+        "repo_name": "AmirhosseinDotZip/Gemini-Style-Editor",
+        "stars": 1
+    },
+    {
+        "repo_name": "someStranger8/Dotfiles",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/CarExPics",
+        "stars": 1
+    },
+    {
+        "repo_name": "Shresht7/Game-of-Life",
+        "stars": 1
+    },
+    {
+        "repo_name": "Shresht7/AsciiVision",
+        "stars": 1
+    },
+    {
+        "repo_name": "Shresht7/Configs",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/simple-guss-game",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/jump-game",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/super-resolution",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/XOXO",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/mui-next-starter-yt",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/Resume",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/server-test",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/botofood",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/DataCarEx",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/sentimentAnalysisIMG",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/compiler_project",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/alirezakhnn",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/crm-project-botostart",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/nextjs_jsm_instance",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/CmdTools",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/powershellconf",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/pics_cropper_for_scanner",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/Deutsch",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/MYResumeSheet",
+        "stars": 1
+    },
+    {
+        "repo_name": "taha-sayadian/portfolio",
+        "stars": 1
+    },
+    {
+        "repo_name": "taha-sayadian/webpage2002",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/DuckSearchEnging",
+        "stars": 1
+    },
+    {
+        "repo_name": "sinaufeuk/new-version",
+        "stars": 1
+    },
+    {
+        "repo_name": "RamaArbnor/Perlin-Noise",
+        "stars": 1
+    },
+    {
+        "repo_name": "jsuvanto/bmi-calculator",
+        "stars": 1
+    },
+    {
+        "repo_name": "katzdzienkowska/Reddit_Search_App",
+        "stars": 1
+    },
+    {
+        "repo_name": "ldequadra/react-bmi",
+        "stars": 1
+    },
+    {
+        "repo_name": "naemazam/Assembly-BIOdata",
+        "stars": 1
+    },
+    {
+        "repo_name": "alirezakhnn/Raise-career",
+        "stars": 1
+    }
+]
